@@ -15,6 +15,8 @@ namespace _9_aspnetcore_configuration2_http_client
             app.MapControllers(); //added
 
             app.Run();
+
+            //...to finish lessons  159-160-161
         }
     }
 }
